@@ -16,7 +16,7 @@ Want to avoid storing AWS access keys in Acorn db (or on file system accessible 
     - Look into password vault like the one used with JBoss - still stored in db encrypted, but encryption key is stored on server in file only visible to process that runs acorn.  
 
 
-* Possible AWS API operations:
+* In order to evaluate security impacts, here is a list of possible AWS API operations:
     - For basic functionality:
       - Get list of instances
       - Change instance Name tag value
