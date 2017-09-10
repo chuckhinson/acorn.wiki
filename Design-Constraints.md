@@ -9,7 +9,7 @@ Some (many?) of these constraints are driven by the author's desire to experimen
       - Should always validate linkage and refuse to manage an instance if the linkage data is not correct.
 * Must offer a RESTful API
 * Use Node JS for app server
-* User Angular for front-end UI
+* Use Angular for front-end UI
 * Link with AD for authn and authz
 * Limit use of AWS Access keys and avoid storing unencrypted access key in Acorn db
     - treat access key like passwords - should never be stored unencrypted.
