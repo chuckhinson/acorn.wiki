@@ -23,13 +23,8 @@ Acorn support the following use cases:
    - disk volume info
 1. Manage/unmanage instances
    - display list of all AWS instances with link to acorn server.
-     This will allow us to see what unmanaged instances exist.  Could also do the
-	 same in AWS by sorting by AcornId tag.
-   - Must first create server in Acorn and then attache in AWS instance to it.
+     This will allow us to see what unmanaged instances exist.  Could also do the same in AWS by sorting by AcornId tag.
+   - Must first create server in Acorn and then attach an AWS instance to it.
      - create two-way linkage - Acorn Id <--> AWS Id
-     - Acorn Id stored as a tag in AWS, used to help associated instance with servers
-       - when acorn pulls instance data, it must match it up with acorn servers.  If someone 
-         reverts or recreates an instance, the instance id will change.  Dont want ot rely
-         on the name either. Acorn Id would be used to find instances that were recreated and
-         now have a different instance id but that we want to automatically associate with
-         an existing acorn server.		 
+     - Acorn Id stored as a tag in AWS, used to help associate instance with servers
+       - when acorn pulls instance data, it must match it up with acorn servers.  If someone reverts or recreates an instance, the instance id will change.  Dont want to rely on the name either. Acorn Id would be used to find instances that were recreated and now have a different instance id but that we want to automatically associate with an existing acorn server.
