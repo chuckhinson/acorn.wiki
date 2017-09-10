@@ -8,32 +8,28 @@
    - POST - post Server Launch Document (with template AMI ID) to launch new server
         - returns Server Detail Document including correlation ID for outstanding operations so
 		  we can poll progress.
-
 * acon/servers/{serverId}
    - GET - gets server details
    - POST - Server Command Document to start/stop/reboot, update or revert to snapshot
         - possibly post to acon/servers/serverId/control instead
    - DELETE - terminate instance
- 
 * acon/servers/{serverId}/schedule (GET/PUT)
 * acon/servers/{serverId}/notes (GET/PUT)
 * acon/servers/{serverId}/log (GET only)
 * acon/instances/ (GET only)
-
+    - GET - returns list of all AWS instances, document includes managed/orphan status.
+          - May be filterable by managed/orphan status
  
 * acon/snapshots
    - GET - returns Snapshot Inventory Document
    - POST - post Snapshot Command Document to create new snapshot
- 
 * acon/snapshots/{AmiId}
    - GET - return Snapshot Detail Document
    - DELETE - deletes snapshot
  
- 
 * acon/templates
    - GET - returns Template Iventory Document
    - POST - post Tempate Command Document to create new template
- 
 * acon/templates/{AmiId}
    - GET - return Template Detail Document
    - DELETE - delete template
@@ -71,6 +67,8 @@
     to allow only one operation at a time.
 * Server Launch Document	
    - Document containing template AMI ID and any additional data needed to launch an instance
+* Instance Inventory Document
+    - List of aws instances including managed/orphan status
 
 * Snapshot Inventory Document
    - list of snapshots known to the system (have to determine how we tell which AMIs are snapshots vs templates)
