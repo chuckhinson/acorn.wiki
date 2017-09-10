@@ -10,7 +10,7 @@ Want to avoid storing AWS access keys in Acorn db (or on file system accessible 
     - When we roll keys, how does the user switch to the new key?  
       - Admin users can copy paste from AWS console.
       - Regular users shouldnt know about this.
-        - Maybe app has tool where admin can copy/paste new access key into app and then as regular users log in, the app will grab the new key and update the user's profile with the new key (encrypted with the user's password).
+        - Maybe app has tool where admin can copy/paste new access key into app (stored in memory) and then as regular users log in, the app will grab the new key and update the user's profile with the new key (encrypted with the user's password).
         - Have to deal with issue where app restarts.  Will have to allow key lifespans to overlap.  
         - Also have to deal with issue where some users log in infrequently and miss the key roll.
     - Look into password vault like the one used with JBoss - still stored in db encrypted, but encryption key is stored on server in file only visible to process that runs acorn.  
