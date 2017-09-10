@@ -13,7 +13,8 @@ Acorn support the following use cases:
 1. Turn server on/off
 1. Adjust server schedule  
    - Permanently
-   - Termporarily (include time period in effect)
+   - Temporarily (include time period in effect)
+1. Attach comments/notes to a server
 1. Log changes/actions
    - user/timestemp/action(s)
 1. Export inventory to csv
