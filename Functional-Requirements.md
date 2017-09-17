@@ -10,6 +10,12 @@ Acorn support the following use cases:
     - ip address (public/private/elastic)
     - subnet
     - comments/notes
+    - status
+      - power on/off
+      - linkage
+        - Ok/Linked: instance.acornId = server.acornId && instance.instanceId = server.instanceId
+        - Widow: server.instanceId points to nonexistant instance
+        - Confused Widow: server.InstanceId == isntance.intance && server.acornId != instance.acornId
 1. Turn server on/off
 1. Adjust server schedule  
    - Permanently
@@ -24,7 +30,9 @@ Acorn support the following use cases:
    - disk volume info
 1. Manage/unmanage instances
    - display list of all AWS instances with link to acorn server.
-     This will allow us to see what unmanaged instances exist.  Could also do the same in AWS by sorting by AcornId tag.
+     - This will allow us to see what unmanaged instances exist.  Could also do the same in AWS by sorting by AcornId tag.
+        - Orphan: instance.acornId points to nonexistent server
+        - Confused Orphan: instance.acornId == server.acornId && instance.instanceId != server.instanceId
    - Must first create server in Acorn and then attach an AWS instance to it.
      - create two-way linkage - Acorn Id <--> AWS Id
      - Acorn Id stored as a tag in AWS, used to help associate instance with servers
